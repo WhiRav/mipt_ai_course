@@ -1,0 +1,25 @@
+{
+  "model": {
+    "name": "qwen3.5:4b",
+    "revision": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "quantization": "Q4_K_M",
+    "thinking": "off",
+    "sampling": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "max_tokens": 1024
+    }
+  },
+  "api": {
+    "base_url": "http://localhost:11434/v1",
+    "api_key": "ollama"
+  },
+  "limits": {
+    "max_llm_calls_per_question": 4,
+    "max_input_tokens_total": 16384,
+    "max_output_tokens_total": 4096,
+    "max_input_output_per_request": 8192,
+    "max_ram_gb": 8,
+    "timeout_seconds": 120
+  }
+}

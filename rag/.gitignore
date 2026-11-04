@@ -1,0 +1,26 @@
+# Standalone bundle: generated/private files stay local.
+.venv/
+.venv.backup-*/
+venv/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.gguf
+*.safetensors
+*.pt
+*.pth
+/corpus.jsonl
+/raw_pages.jsonl
+/index/
+/artifacts/
+/evidence/
+/rebuild/
+/runs/
+dev_answers.jsonl
+dev_trace.jsonl
+own_answers.jsonl
+own_trace.jsonl

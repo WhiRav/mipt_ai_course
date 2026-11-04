@@ -1,0 +1,38 @@
+# Python 3.11+; installation verified on Python 3.14.10.
+# All direct and transitive dependencies pinned, as required by the assignment.
+# Direct and transitive pins verified in the same environment.
+
+# Extract text and page/block metadata from the Russian math textbook PDF.
+pymupdf==1.28.2
+
+# Provide BM25 lexical retrieval without a RAG framework.
+rank_bm25==0.2.2
+
+# Call the externally served Qwen endpoint through an OpenAI-compatible client.
+openai==3.45.0
+
+# Estimate token budgets; use endpoint usage for authoritative Qwen trace counts.
+tiktoken==0.14.0
+
+# Store numerical arrays and compute retrieval scores; supports Python 3.11.
+numpy==2.3.5
+
+# Transitive dependencies from the same clean environment (no version changes).
+annotated-types==0.8.0
+anyio==4.16.0
+certifi==2026.10.23
+charset-normalizer==3.5.2
+h11==0.16.0
+httpcore2==2.16.0
+httpx2==2.16.0
+idna==3.20
+jiter==0.18.0
+pydantic==2.14.2
+pydantic_core==2.50.2
+regex==2026.9.29
+requests==2.34.2
+sniffio==1.3.1
+truststore==0.10.5
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+urllib3==2.8.0

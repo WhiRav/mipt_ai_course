@@ -1,0 +1,7 @@
+{
+  "sha256": "e30cc1179be2a17dee914c7f41b7352aba8b998dd017397878683c3eed57e4ad",
+  "blocks": 559,
+  "pdf_sha256": "629f4b668ff43abf2a6e621aefd0f50e165ce8e88c52c05769149e1267d033ec",
+  "id_scheme": "b_{pdf_page:04d}_{first_source_paragraph:03d}",
+  "section_scheme": "last applicable PDF outline title; page-granularity, no intra-page boundary inference"
+}

@@ -1,0 +1,13 @@
+{
+  "runtime": "runtime.json",
+  "mode": "rag",
+  "top_k": 5,
+  "bm25_k1": 1.5,
+  "bm25_b": 0.75,
+  "option_aware": true,
+  "neighbors": true,
+  "retry": true,
+  "context_bytes": 9000,
+  "block_chars": 900,
+  "json_mode": true
+}
