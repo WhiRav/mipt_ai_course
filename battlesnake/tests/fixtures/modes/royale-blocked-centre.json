@@ -1,0 +1,40 @@
+{
+  "name": "royale-blocked-centre",
+  "mode": "royale",
+  "note": "Our snake is in the bottom strip. The inward route is walled by 'b' at y=1 x=1..9, so the only passages out are (0,1) and (10,1), both ring 0 and therefore hazard from turn 25, with their ring-1 neighbours becoming hazard at turn 50. The position asks whether a route through the next compression is compared, not whether the centre is closer. Bodies and health are authored anchors, not a simulated game: the stand holds them between anchors and only advances the turn and the bands.",
+  "game": {
+    "id": "fixture-royale-blocked-centre",
+    "timeout": 500,
+    "map": "royale",
+    "ruleset": {
+      "name": "standard",
+      "version": "v1.2.3",
+      "settings": {
+        "foodSpawnChance": 15,
+        "minimumFood": 1,
+        "hazardDamagePerTurn": 14,
+        "royale": {"shrinkEveryNTurns": 25}
+      }
+    }
+  },
+  "board": {
+    "width": 11,
+    "height": 11,
+    "shrink": {"every": 25, "first": 25},
+    "food": [[10, 4], [0, 3], [3, 4]]
+  },
+  "you": "ours",
+  "snakes": [
+    {"id": "ours", "health": 100, "body": [[3, 0], [2, 0], [1, 0]]},
+    {"id": "b", "health": 90, "body": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1]]},
+    {"id": "c", "health": 70, "body": [[5, 5], [6, 5], [6, 6], [7, 6]]},
+    {"id": "d", "health": 55, "body": [[8, 7], [8, 8], [9, 8]]}
+  ],
+  "frames": [
+    {"turn": 20, "bands": 0},
+    {"turn": 25, "bands": 1, "changed": {"ours": {"health": 81, "body": [[7, 0], [6, 0], [5, 0], [4, 0]]}}},
+    {"turn": 49, "bands": 1, "changed": {"ours": {"health": 40, "body": [[10, 3], [10, 2], [10, 1], [10, 0]]}}},
+    {"turn": 50, "bands": 2, "changed": {"ours": {"health": 26, "body": [[9, 3], [10, 3], [10, 2], [10, 1]]}}},
+    {"turn": 52, "bands": 2, "changed": {"ours": {"health": 24, "body": [[7, 3], [8, 3], [9, 3], [10, 3]]}}}
+  ]
+}

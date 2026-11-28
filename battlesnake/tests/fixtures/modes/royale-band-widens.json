@@ -1,0 +1,39 @@
+{
+  "name": "royale-band-widens",
+  "mode": "royale",
+  "note": "Row y=2 is ring 2: free at turns 72..74, hazard from turn 75, and snake 'ours' sits on it and 'b' just behind it, so the same cells are sent free at 74 and hazard at 75. A hazard that clears cannot be honest here: in Royale hazards only grow, so 'hazard now, free after the next compression' is not a position this ruleset can produce, and the fixture does not invent one. What it catches is a static hazard set, and a snake already standing inside the current band ('c' at x=1, ring 1 since turn 50).",
+  "game": {
+    "id": "fixture-royale-band-widens",
+    "timeout": 500,
+    "map": "royale",
+    "ruleset": {
+      "name": "standard",
+      "version": "v1.2.3",
+      "settings": {
+        "foodSpawnChance": 15,
+        "minimumFood": 1,
+        "hazardDamagePerTurn": 14,
+        "royale": {"shrinkEveryNTurns": 25}
+      }
+    }
+  },
+  "board": {
+    "width": 11,
+    "height": 11,
+    "shrink": {"every": 25, "first": 25},
+    "food": [[3, 5], [2, 8]]
+  },
+  "you": "ours",
+  "snakes": [
+    {"id": "ours", "health": 28, "body": [[4, 2], [5, 2], [6, 2], [6, 3]]},
+    {"id": "b", "health": 60, "body": [[7, 6], [8, 6], [8, 5]]},
+    {"id": "c", "health": 45, "body": [[1, 4], [1, 5], [2, 5]]},
+    {"id": "d", "health": 50, "body": [[6, 8], [6, 9], [7, 9]]}
+  ],
+  "frames": [
+    {"turn": 72, "bands": 2},
+    {"turn": 74, "bands": 2, "changed": {"ours": {"health": 26, "body": [[3, 2], [4, 2], [5, 2], [6, 2]]}}},
+    {"turn": 75, "bands": 3, "changed": {"ours": {"health": 12, "body": [[3, 3], [3, 2], [4, 2], [5, 2]]}}},
+    {"turn": 77, "bands": 3, "changed": {"ours": {"health": 10, "body": [[5, 4], [4, 4], [3, 4], [3, 3]]}}}
+  ]
+}

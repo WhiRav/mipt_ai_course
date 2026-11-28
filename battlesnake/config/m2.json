@@ -1,0 +1,7 @@
+{
+  "reference": "m1",
+  "candidate": "pos-v1",
+  "dev": [41, 42, 43, 44, 45, 46, 47, 48],
+  "holdout": [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120],
+  "promotion_rule": "All holdout pairs complete without API faults; points = W + D/2, promote if 95% paired percentile bootstrap lower bound > 0.5 (10000 resamples, RNG seed 20261123). Local comparator only."
+}

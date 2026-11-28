@@ -1,0 +1,292 @@
+{
+  "diagnostics": true,
+  "policy": "joint-apex-late",
+  "bot_cpu": 2,
+  "driver_cpu": 0,
+  "core_socket": {
+    "2": [
+      "2",
+      "0"
+    ],
+    "0": [
+      "0",
+      "0"
+    ]
+  },
+  "cpu_model": "AMD Ryzen 9 7845HX with Radeon Graphics",
+  "bot_sha256": "19c379ff8cd3de409ae4b53ee91e08d4de209758e06a604a1f25e17e1be5373e",
+  "cohorts": [
+    {
+      "fixture": "typical_11x11",
+      "mode": "cold_new_process",
+      "attempted": 30,
+      "completed": 30,
+      "ms": {
+        "p50": 180.404227,
+        "p95": 180.472205,
+        "p99": 181.549447,
+        "max": 181.549447
+      },
+      "warmup_errors": {
+        "timeout": 0,
+        "invalid": 0,
+        "transport": 0,
+        "at_or_over_500ms": 0,
+        "diagnostics_invalid": 0
+      },
+      "timeout": 0,
+      "invalid": 0,
+      "transport": 0,
+      "at_or_over_500ms": 0,
+      "diagnostics_invalid": 0,
+      "search": {
+        "depth": {
+          "11": 30
+        },
+        "stop": {
+          "deadline": 30
+        },
+        "max_nodes": 1433978,
+        "max_us": 180017
+      }
+    },
+    {
+      "fixture": "typical_11x11",
+      "mode": "warm_keepalive",
+      "attempted": 1000,
+      "completed": 1000,
+      "ms": {
+        "p50": 180.280916,
+        "p95": 180.366997,
+        "p99": 180.553557,
+        "max": 181.501346
+      },
+      "warmup_errors": {
+        "timeout": 0,
+        "invalid": 0,
+        "transport": 0,
+        "at_or_over_500ms": 0,
+        "diagnostics_invalid": 0
+      },
+      "timeout": 0,
+      "invalid": 0,
+      "transport": 0,
+      "at_or_over_500ms": 0,
+      "diagnostics_invalid": 0,
+      "search": {
+        "depth": {
+          "11": 1000
+        },
+        "stop": {
+          "deadline": 1000
+        },
+        "max_nodes": 1437552,
+        "max_us": 180032
+      }
+    },
+    {
+      "fixture": "contested_11x11",
+      "mode": "cold_new_process",
+      "attempted": 30,
+      "completed": 30,
+      "ms": {
+        "p50": 180.264576,
+        "p95": 180.284803,
+        "p99": 180.286277,
+        "max": 180.286277
+      },
+      "warmup_errors": {
+        "timeout": 0,
+        "invalid": 0,
+        "transport": 0,
+        "at_or_over_500ms": 0,
+        "diagnostics_invalid": 0
+      },
+      "timeout": 0,
+      "invalid": 0,
+      "transport": 0,
+      "at_or_over_500ms": 0,
+      "diagnostics_invalid": 0,
+      "search": {
+        "depth": {
+          "11": 30
+        },
+        "stop": {
+          "deadline": 30
+        },
+        "max_nodes": 1454082,
+        "max_us": 180009
+      }
+    },
+    {
+      "fixture": "contested_11x11",
+      "mode": "warm_keepalive",
+      "attempted": 1000,
+      "completed": 1000,
+      "ms": {
+        "p50": 180.288251,
+        "p95": 180.375403,
+        "p99": 180.436719,
+        "max": 180.937979
+      },
+      "warmup_errors": {
+        "timeout": 0,
+        "invalid": 0,
+        "transport": 0,
+        "at_or_over_500ms": 0,
+        "diagnostics_invalid": 0
+      },
+      "timeout": 0,
+      "invalid": 0,
+      "transport": 0,
+      "at_or_over_500ms": 0,
+      "diagnostics_invalid": 0,
+      "search": {
+        "depth": {
+          "11": 1000
+        },
+        "stop": {
+          "deadline": 1000
+        },
+        "max_nodes": 1446301,
+        "max_us": 180060
+      }
+    },
+    {
+      "fixture": "fallback_1ms",
+      "mode": "cold_new_process",
+      "attempted": 30,
+      "completed": 30,
+      "ms": {
+        "p50": 0.243447,
+        "p95": 0.291607,
+        "p99": 0.311545,
+        "max": 0.311545
+      },
+      "warmup_errors": {
+        "timeout": 0,
+        "invalid": 0,
+        "transport": 0,
+        "at_or_over_500ms": 0,
+        "diagnostics_invalid": 0
+      },
+      "timeout": 0,
+      "invalid": 0,
+      "transport": 0,
+      "at_or_over_500ms": 0,
+      "diagnostics_invalid": 0,
+      "search": {
+        "depth": {
+          "0": 30
+        },
+        "stop": {
+          "short-timeout": 30
+        },
+        "max_nodes": 0,
+        "max_us": 0
+      }
+    },
+    {
+      "fixture": "fallback_1ms",
+      "mode": "warm_keepalive",
+      "attempted": 1000,
+      "completed": 1000,
+      "ms": {
+        "p50": 0.06408,
+        "p95": 0.114274,
+        "p99": 0.446298,
+        "max": 1.698867
+      },
+      "warmup_errors": {
+        "timeout": 0,
+        "invalid": 0,
+        "transport": 0,
+        "at_or_over_500ms": 0,
+        "diagnostics_invalid": 0
+      },
+      "timeout": 0,
+      "invalid": 0,
+      "transport": 0,
+      "at_or_over_500ms": 0,
+      "diagnostics_invalid": 0,
+      "search": {
+        "depth": {
+          "0": 1000
+        },
+        "stop": {
+          "short-timeout": 1000
+        },
+        "max_nodes": 0,
+        "max_us": 0
+      }
+    },
+    {
+      "fixture": "stress_64x64",
+      "mode": "cold_new_process",
+      "attempted": 30,
+      "completed": 30,
+      "ms": {
+        "p50": 180.622467,
+        "p95": 180.745258,
+        "p99": 180.784882,
+        "max": 180.784882
+      },
+      "warmup_errors": {
+        "timeout": 0,
+        "invalid": 0,
+        "transport": 0,
+        "at_or_over_500ms": 0,
+        "diagnostics_invalid": 0
+      },
+      "timeout": 0,
+      "invalid": 0,
+      "transport": 0,
+      "at_or_over_500ms": 0,
+      "diagnostics_invalid": 0,
+      "search": {
+        "depth": {
+          "10": 30
+        },
+        "stop": {
+          "deadline": 30
+        },
+        "max_nodes": 57508,
+        "max_us": 180167
+      }
+    },
+    {
+      "fixture": "stress_64x64",
+      "mode": "warm_keepalive",
+      "attempted": 1000,
+      "completed": 1000,
+      "ms": {
+        "p50": 180.492713,
+        "p95": 180.622126,
+        "p99": 180.790683,
+        "max": 181.528177
+      },
+      "warmup_errors": {
+        "timeout": 0,
+        "invalid": 0,
+        "transport": 0,
+        "at_or_over_500ms": 0,
+        "diagnostics_invalid": 0
+      },
+      "timeout": 0,
+      "invalid": 0,
+      "transport": 0,
+      "at_or_over_500ms": 0,
+      "diagnostics_invalid": 0,
+      "search": {
+        "depth": {
+          "10": 1000
+        },
+        "stop": {
+          "deadline": 1000
+        },
+        "max_nodes": 57572,
+        "max_us": 180272
+      }
+    }
+  ]
+}

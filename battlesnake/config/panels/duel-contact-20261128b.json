@@ -1,0 +1,67 @@
+{
+  "name": "duel-contact-20261128b",
+  "arms": {
+    "baseline": {
+      "policy": "joint-apex-late",
+      "binary": "/tmp/base-21e1194/target/release/snake-duels"
+    },
+    "candidate": {
+      "policy": "joint-apex-contact",
+      "binary": "target/release/snake-duels"
+    }
+  },
+  "profiles": [
+    "apex"
+  ],
+  "seeds": [
+    91401,
+    91402,
+    91403,
+    91404,
+    91405,
+    91406,
+    91407,
+    91408,
+    91409,
+    91410,
+    91411,
+    91412,
+    91413,
+    91414,
+    91415,
+    91416,
+    91417,
+    91418,
+    91419,
+    91420,
+    91421,
+    91422,
+    91423,
+    91424,
+    91425,
+    91426,
+    91427,
+    91428,
+    91429,
+    91430,
+    91431,
+    91432
+  ],
+  "min_seeds": 32,
+  "chunk": 8,
+  "watchdog": 420,
+  "gates": {
+    "per_profile_loss_pp": 5.0
+  },
+  "sha256": {
+    "baseline": "29ed67dff93adcdd53aed8c2f6a6790ff1ef475e60ff3c0d08c6ac59bcee9c30",
+    "candidate": "aef86778c3f2337e73795801d8321bd4844d7bb51a1d57deaa0c090ea634d9ed"
+  },
+  "pins": {
+    "cli": "5ae270e3936e2b7d024d723c0722d8bbc1e69684ac7181b04a0d6d6025ce1e00",
+    "apex": "580a65ca4ab234b9f428a5ec4c2ae49babe3f7f5b645ba727e2c39fce5ec82f6",
+    "snork": "82650f3acf734b98477cd40127757c631e42da61dda898df1bb095bc2e736cb8",
+    "harness": "f386e2220d58d792a6e74f4923d4c5252f84ecb28ef0611f9bf8c4cde7fb8875"
+  },
+  "pins_unavailable": []
+}
