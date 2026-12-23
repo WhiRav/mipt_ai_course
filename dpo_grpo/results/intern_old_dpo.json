@@ -1,0 +1,7 @@
+{
+  "seconds": 61.845436096191406,
+  "mean_answer_tokens": 99.5,
+  "min_tokens": 15,
+  "max_tokens": 256,
+  "accuracy": 0.53
+}

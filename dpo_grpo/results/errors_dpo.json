@@ -1,0 +1,10 @@
+{
+  "correct": 155,
+  "no_format": 7,
+  "no_format_long": 7,
+  "extraction": 1,
+  "wrong_number": 137,
+  "ref_num_in_text": 23,
+  "accuracy": 0.5166666666666667,
+  "n": 300
+}

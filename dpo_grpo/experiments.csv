@@ -1,0 +1,17 @@
+name,method,generations,generation_minutes,train_minutes,total_minutes,dev_accuracy,mean_answer_tokens
+base,base,0,0.00,0.00,0.00,0.4700,144.71
+dpo_stage1,dpo,2000,23.02,1.69,24.71,0.5300,111.33
+dpo,dpo,2000,23.02,2.81,25.83,0.5167,99.07
+grpo,grpo,2000,36.42,6.75,43.17,0.5500,113.66
+dpo_ablation_beta0.5,dpo,2000,23.02,1.56,24.58,0.5167,144.01
+grpo_dapo,grpo,2000,26.16,5.89,32.05,0.5567,132.76
+grpo_dapo_fmt,grpo+dpo_fmt,0,0.00,0.57,0.57,0.5200,99.42
+grpo_format_only,grpo,2000,28.97,6.54,35.52,0.5033,137.28
+grpo_random,grpo,2000,31.56,5.76,37.32,0.4333,160.82
+dpo_iter1,dpo,1000,5.98,0.71,6.69,0.5100,122.12
+dpo_iter,dpo,2000,14.83,1.57,16.40,0.5067,143.89
+dpo_step,dpo_step,0,0.00,1.10,1.10,0.2633,124.40
+simpo,simpo,0,0.00,1.62,1.62,0.5467,138.63
+dpo_sigmoid_norm,dpo,0,0.00,1.10,1.10,0.4600,189.70
+dpo_s2,dpo,2000,11.88,1.78,13.66,0.5500,156.99
+grpo_dapo_s2,grpo,2000,26.57,6.01,32.58,0.5367,146.29

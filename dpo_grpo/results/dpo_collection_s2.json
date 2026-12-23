@@ -1,0 +1,13 @@
+{
+  "n_tasks": 500,
+  "k": 4,
+  "n_solutions": 2000,
+  "per_sample_accuracy": 0.411,
+  "tasks_all_correct": 75,
+  "tasks_all_wrong": 162,
+  "tasks_mixed": 263,
+  "n_pairs": 884,
+  "generation_seconds": 712.9306497573853,
+  "adapter": "none",
+  "start": 0
+}

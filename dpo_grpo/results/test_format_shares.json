@@ -1,0 +1,32 @@
+{
+  "base": {
+    "n": 1319,
+    "ids_match": true,
+    "format_share": 0.8317,
+    "answer_field_mismatch": 0
+  },
+  "dpo": {
+    "n": 1319,
+    "ids_match": true,
+    "format_share": 0.9545,
+    "answer_field_mismatch": 0
+  },
+  "grpo": {
+    "n": 1319,
+    "ids_match": true,
+    "format_share": 0.9545,
+    "answer_field_mismatch": 0
+  },
+  "grpo_dapo": {
+    "n": 1319,
+    "ids_match": true,
+    "format_share": 0.9143,
+    "answer_field_mismatch": 0
+  },
+  "grpo_dapo_fmt": {
+    "n": 1319,
+    "ids_match": true,
+    "format_share": 0.9712,
+    "answer_field_mismatch": 0
+  }
+}

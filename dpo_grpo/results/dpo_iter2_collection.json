@@ -1,0 +1,13 @@
+{
+  "n_tasks": 250,
+  "k": 4,
+  "n_solutions": 1000,
+  "per_sample_accuracy": 0.436,
+  "tasks_all_correct": 45,
+  "tasks_all_wrong": 76,
+  "tasks_mixed": 129,
+  "n_pairs": 426,
+  "generation_seconds": 530.9946141242981,
+  "adapter": "adapters/dpo_iter1",
+  "start": 250
+}
