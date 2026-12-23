@@ -1,0 +1,19 @@
+Примеров для обучения: 6229 (из них без вызова: 1229)
+Токенизировано: 6229
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<01:28,  3.62it/s]Loading weights:  79%|███████▉  | 253/320 [00:00<00:00, 859.22it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 747.72it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 5536.51it/s]
+Fetching 335 files:   0%|          | 0/335 [00:00<?, ?it/s]Fetching 335 files: 100%|██████████| 335/335 [00:00<00:00, 5690.40it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 6428.29it/s]
+Fetching 335 files:   0%|          | 0/335 [00:00<?, ?it/s]Fetching 335 files: 100%|██████████| 335/335 [00:00<00:00, 6859.53it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 6057.80it/s]
+Fetching 43 files:   0%|          | 0/43 [00:00<?, ?it/s]Fetching 43 files: 100%|██████████| 43/43 [00:00<00:00, 6206.09it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 2628.64it/s]
+Fetching 43 files:   0%|          | 0/43 [00:00<?, ?it/s]Fetching 43 files: 100%|██████████| 43/43 [00:00<00:00, 6562.42it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 3846.64it/s]
+Fetching 335 files:   0%|          | 0/335 [00:00<?, ?it/s]Fetching 335 files: 100%|██████████| 335/335 [00:00<00:00, 5536.39it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 4082.54it/s]
+/home/whirav/Projects/mipt/AI/LoRA/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+DoRA: исправлены строки с нулевой нормой
+Обучаемых параметров: 10,622,976 (всего 763,016,000)
+step 25/390 loss 1.1222039219632278 elapsed 111s mem 3.96GB

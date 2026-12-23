@@ -1,0 +1,23 @@
+{
+  "name": "lora_r16_all_2ep_negfix",
+  "rank": 16,
+  "alpha": 32.0,
+  "target": "all",
+  "quant": "none",
+  "dora": false,
+  "epochs": 2,
+  "max_train": null,
+  "neg_ratio": 0.2,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "lr": 0.0002,
+  "trainable_params": 10223616,
+  "steps": 782,
+  "train_examples": 6250,
+  "train_minutes": 34.36,
+  "peak_memory_gb": 2.64,
+  "peak_memory_reserved_gb": 2.91,
+  "neg_exact": true,
+  "neg_nonempty": true,
+  "test_answers_generated": true
+}

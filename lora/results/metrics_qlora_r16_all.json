@@ -1,0 +1,20 @@
+{
+  "name": "qlora_r16_all",
+  "rank": 16,
+  "alpha": 32.0,
+  "target": "all",
+  "quant": "4bit",
+  "dora": false,
+  "epochs": 1,
+  "max_train": null,
+  "neg_ratio": 0.25,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "lr": 0.0002,
+  "trainable_params": 10223616,
+  "steps": 390,
+  "train_examples": 6229,
+  "train_minutes": 11.53,
+  "peak_memory_gb": 1.82,
+  "peak_memory_reserved_gb": 2.05
+}

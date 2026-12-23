@@ -1,0 +1,1 @@
+Terminated                 $PY train.py --out adapters/dora_r16_all --rank 16 --alpha 32 --target all --dora --epochs 1 --batch-size 2 --grad-accum 8 --lr 2e-4 --log-every 25 > logs_train_dora_r16_all.txt 2>&1

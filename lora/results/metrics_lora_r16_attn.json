@@ -1,0 +1,20 @@
+{
+  "name": "lora_r16_attn",
+  "rank": 16,
+  "alpha": 32.0,
+  "target": "attn",
+  "quant": "none",
+  "dora": false,
+  "epochs": 1,
+  "max_train": null,
+  "neg_ratio": 0.25,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "lr": 0.0002,
+  "trainable_params": 4915200,
+  "steps": 390,
+  "train_examples": 6229,
+  "train_minutes": 8.93,
+  "peak_memory_gb": 2.43,
+  "peak_memory_reserved_gb": 2.63
+}

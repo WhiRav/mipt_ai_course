@@ -1,0 +1,32 @@
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:  33%|███▎      | 106/320 [00:00<00:00, 1053.62it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 1762.93it/s]
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+predict: 16/300
+predict: 32/300
+predict: 48/300
+predict: 64/300
+predict: 80/300
+predict: 96/300
+predict: 112/300
+predict: 128/300
+predict: 144/300
+predict: 160/300
+predict: 176/300
+predict: 192/300
+predict: 208/300
+predict: 224/300
+predict: 240/300
+predict: 256/300
+predict: 272/300
+predict: 288/300
+predict: 300/300
+Записано 300 ответов в dev_pred_lora_r16_all_2ep_oldneg.jsonl

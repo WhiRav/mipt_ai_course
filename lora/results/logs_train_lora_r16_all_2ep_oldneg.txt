@@ -1,0 +1,73 @@
+Примеров для обучения: 6229 (из них без вызова: 1229)
+Токенизировано: 6229
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:36,  8.71it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 1692.07it/s]
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+/home/whirav/Projects/mipt/AI/LoRA/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+Обучаемых параметров: 10,223,616 (всего 762,616,640)
+step 25/780 loss 1.1209551668226778 elapsed 41s mem 2.01GB
+step 50/780 loss 0.5286489103038912 elapsed 82s mem 2.28GB
+step 75/780 loss 0.5573978560264368 elapsed 123s mem 2.37GB
+step 100/780 loss 0.461202014137707 elapsed 165s mem 2.37GB
+step 125/780 loss 0.5287562826513386 elapsed 206s mem 2.37GB
+step 150/780 loss 0.365338954354811 elapsed 245s mem 2.37GB
+step 175/780 loss 0.581917864973966 elapsed 286s mem 2.37GB
+step 200/780 loss 0.4152898347747396 elapsed 325s mem 2.37GB
+step 225/780 loss 0.48548991644111084 elapsed 366s mem 2.51GB
+step 250/780 loss 0.409100555709083 elapsed 405s mem 2.51GB
+step 275/780 loss 0.38493572693465467 elapsed 445s mem 2.51GB
+step 300/780 loss 0.27637105717869415 elapsed 484s mem 2.51GB
+step 325/780 loss 0.2682302719784639 elapsed 523s mem 2.51GB
+step 350/780 loss 0.3923587728021994 elapsed 562s mem 2.51GB
+step 375/780 loss 0.4025815380131462 elapsed 603s mem 2.51GB
+step 400/780 loss 0.21327472917015255 elapsed 642s mem 2.51GB
+step 425/780 loss 0.17190363898746 elapsed 684s mem 2.51GB
+step 450/780 loss 0.22876555874232507 elapsed 722s mem 2.51GB
+step 475/780 loss 0.16067495980734747 elapsed 762s mem 2.51GB
+step 500/780 loss 0.13822017173697532 elapsed 802s mem 2.51GB
+step 525/780 loss 0.12768163989772802 elapsed 841s mem 2.51GB
+step 550/780 loss 0.1673159563610261 elapsed 882s mem 2.51GB
+step 575/780 loss 0.25336212649739537 elapsed 921s mem 2.51GB
+step 600/780 loss 0.12745406631554942 elapsed 962s mem 2.51GB
+step 625/780 loss 0.11486684784104 elapsed 1003s mem 2.51GB
+step 650/780 loss 0.2285107479112412 elapsed 1042s mem 2.51GB
+step 675/780 loss 0.1514796041215777 elapsed 1083s mem 2.51GB
+step 700/780 loss 0.17137886370444902 elapsed 1124s mem 2.51GB
+step 725/780 loss 0.26433873183683315 elapsed 1164s mem 2.51GB
+step 750/780 loss 0.19328232975645732 elapsed 1204s mem 2.51GB
+step 775/780 loss 0.15256846716136352 elapsed 1245s mem 2.51GB
+step 780/780 loss None elapsed 1253s mem 2.51GB
+/home/whirav/Projects/mipt/AI/LoRA/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in Qwen/Qwen3.5-0.8B - will assume that the vocabulary was not modified.
+  warnings.warn(
+{
+  "name": "lora_r16_all_2ep_oldneg",
+  "rank": 16,
+  "alpha": 32.0,
+  "target": "all",
+  "quant": "none",
+  "dora": false,
+  "epochs": 2,
+  "max_train": null,
+  "neg_ratio": 0.25,
+  "neg_exact": false,
+  "neg_nonempty": false,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "lr": 0.0002,
+  "trainable_params": 10223616,
+  "steps": 780,
+  "train_examples": 6229,
+  "train_minutes": 20.88,
+  "peak_memory_gb": 2.51,
+  "peak_memory_reserved_gb": 2.72
+}

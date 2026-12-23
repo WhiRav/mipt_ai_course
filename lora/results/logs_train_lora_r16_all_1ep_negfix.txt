@@ -1,0 +1,57 @@
+Примеров для обучения: 6250 (из них без вызова: 1250)
+Токенизировано: 6250
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:34,  9.24it/s]Loading weights:  36%|███▌      | 115/320 [00:00<00:00, 644.34it/s]Loading weights:  61%|██████    | 195/320 [00:00<00:00, 712.64it/s]Loading weights:  86%|████████▋ | 276/320 [00:00<00:00, 749.37it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 699.79it/s]
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+/home/whirav/Projects/mipt/AI/LoRA/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+Обучаемых параметров: 10,223,616 (всего 762,616,640)
+step 25/391 loss 0.8849655998474918 elapsed 40s mem 2.05GB
+step 50/391 loss 0.5421765995325404 elapsed 81s mem 2.28GB
+step 75/391 loss 0.5850331384935998 elapsed 123s mem 2.28GB
+step 100/391 loss 0.544296036643791 elapsed 164s mem 2.60GB
+step 125/391 loss 0.5098804873792687 elapsed 205s mem 2.60GB
+step 150/391 loss 0.4775249013975554 elapsed 245s mem 2.60GB
+step 175/391 loss 0.48621750622754917 elapsed 286s mem 2.60GB
+step 200/391 loss 0.4410730163019616 elapsed 325s mem 2.60GB
+step 225/391 loss 0.4853214533053688 elapsed 366s mem 2.60GB
+step 250/391 loss 0.3853443441793206 elapsed 406s mem 2.60GB
+step 275/391 loss 0.3703484318900155 elapsed 447s mem 2.60GB
+step 300/391 loss 0.4677282196620945 elapsed 486s mem 2.60GB
+step 325/391 loss 0.37019207522127545 elapsed 526s mem 2.60GB
+step 350/391 loss 0.3905817022948759 elapsed 565s mem 2.60GB
+step 375/391 loss 0.24207459816592747 elapsed 605s mem 2.60GB
+step 391/391 loss None elapsed 631s mem 2.60GB
+/home/whirav/Projects/mipt/AI/LoRA/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in Qwen/Qwen3.5-0.8B - will assume that the vocabulary was not modified.
+  warnings.warn(
+{
+  "name": "lora_r16_all_1ep_negfix",
+  "rank": 16,
+  "alpha": 32.0,
+  "target": "all",
+  "quant": "none",
+  "dora": false,
+  "epochs": 1,
+  "max_train": null,
+  "neg_ratio": 0.2,
+  "neg_exact": true,
+  "neg_nonempty": true,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "lr": 0.0002,
+  "trainable_params": 10223616,
+  "steps": 391,
+  "train_examples": 6250,
+  "train_minutes": 10.51,
+  "peak_memory_gb": 2.6,
+  "peak_memory_reserved_gb": 2.88
+}

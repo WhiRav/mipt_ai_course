@@ -1,0 +1,73 @@
+Примеров для обучения: 6250 (из них без вызова: 1250)
+Токенизировано: 6250
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:48,  6.59it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 1478.68it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 4665.52it/s]
+Fetching 335 files:   0%|          | 0/335 [00:00<?, ?it/s]Fetching 335 files: 100%|██████████| 335/335 [00:00<00:00, 6940.82it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 5304.13it/s]
+Fetching 335 files:   0%|          | 0/335 [00:00<?, ?it/s]Fetching 335 files: 100%|██████████| 335/335 [00:00<00:00, 6663.34it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 3621.43it/s]
+Fetching 43 files:   0%|          | 0/43 [00:00<?, ?it/s]Fetching 43 files: 100%|██████████| 43/43 [00:00<00:00, 5120.09it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 5019.97it/s]
+Fetching 43 files:   0%|          | 0/43 [00:00<?, ?it/s]Fetching 43 files: 100%|██████████| 43/43 [00:00<00:00, 5554.86it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 3646.77it/s]
+Fetching 335 files:   0%|          | 0/335 [00:00<?, ?it/s]Fetching 335 files: 100%|██████████| 335/335 [00:00<00:00, 5576.29it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 3928.63it/s]
+/home/whirav/Projects/mipt/AI/LoRA/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+Обучаемых параметров: 10,223,616 (всего 762,616,640)
+step 25/782 loss 0.9216856343985274 elapsed 40s mem 2.05GB
+step 50/782 loss 0.5787703708194204 elapsed 83s mem 2.28GB
+step 75/782 loss 0.5650076243549119 elapsed 141s mem 2.28GB
+step 100/782 loss 0.54351821409291 elapsed 212s mem 2.60GB
+step 125/782 loss 0.5386761381482029 elapsed 293s mem 2.60GB
+step 150/782 loss 0.4871650771709392 elapsed 370s mem 2.60GB
+step 175/782 loss 0.5056034729001112 elapsed 449s mem 2.60GB
+step 200/782 loss 0.46421722348080946 elapsed 524s mem 2.60GB
+step 225/782 loss 0.5050995394634082 elapsed 603s mem 2.60GB
+step 250/782 loss 0.42492065748869207 elapsed 681s mem 2.60GB
+step 275/782 loss 0.4038640088576358 elapsed 761s mem 2.60GB
+step 300/782 loss 0.5180589600792155 elapsed 836s mem 2.60GB
+step 325/782 loss 0.4206141685793409 elapsed 913s mem 2.60GB
+step 350/782 loss 0.4295118009849102 elapsed 988s mem 2.60GB
+step 375/782 loss 0.2940147669974249 elapsed 1066s mem 2.60GB
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Сохранён адаптер после эпохи 1: adapters/_exp_negfix_2ep/epoch1
+step 400/782 loss 0.2821631758208969 elapsed 1143s mem 2.60GB
+step 425/782 loss 0.22641278811031953 elapsed 1224s mem 2.60GB
+step 450/782 loss 0.22048540809104453 elapsed 1300s mem 2.60GB
+step 475/782 loss 0.2071400724632258 elapsed 1377s mem 2.60GB
+step 500/782 loss 0.1675658380533423 elapsed 1455s mem 2.60GB
+step 525/782 loss 0.13620887763012435 elapsed 1532s mem 2.60GB
+step 550/782 loss 0.16431977647444002 elapsed 1574s mem 2.60GB
+step 575/782 loss 0.26714441038348014 elapsed 1615s mem 2.60GB
+step 600/782 loss 0.1090403494455677 elapsed 1656s mem 2.60GB
+step 625/782 loss 0.21264316736502223 elapsed 1698s mem 2.60GB
+step 650/782 loss 0.16598236377671127 elapsed 1744s mem 2.60GB
+step 675/782 loss 0.2549155144809629 elapsed 1788s mem 2.60GB
+step 700/782 loss 0.13773618367311427 elapsed 1830s mem 2.64GB
+step 725/782 loss 0.1928138919561752 elapsed 1884s mem 2.64GB
+step 750/782 loss 0.13482078350600205 elapsed 1960s mem 2.64GB
+step 775/782 loss 0.16168629059873638 elapsed 2039s mem 2.64GB
+step 782/782 loss None elapsed 2061s mem 2.64GB
+Сохранён адаптер после эпохи 2: adapters/_exp_negfix_2ep/epoch2
+{
+  "name": "_exp_negfix_2ep",
+  "rank": 16,
+  "alpha": 32.0,
+  "target": "all",
+  "quant": "none",
+  "dora": false,
+  "epochs": 2,
+  "max_train": null,
+  "neg_ratio": 0.2,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "lr": 0.0002,
+  "trainable_params": 10223616,
+  "steps": 782,
+  "train_examples": 6250,
+  "train_minutes": 34.36,
+  "peak_memory_gb": 2.64,
+  "peak_memory_reserved_gb": 2.91
+}

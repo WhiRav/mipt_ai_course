@@ -20,6 +20,3 @@ __pycache__/
 /evidence/
 /rebuild/
 /runs/
-dev_trace.jsonl
-own_answers.jsonl
-own_trace.jsonl
